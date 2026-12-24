@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Honda Takahiro — Full-Stack Developer</title>
+  <meta name="description" content="Full-stack developer and founder of Offmkts.com with 10+ years of experience building high-performance web and mobile products with JavaScript, Node.js, React, and AWS.">
+  <meta name="theme-color" content="#F7F5F0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Honda Takahiro — Full-Stack Developer">
+  <meta property="og:description" content="Full-stack developer and founder of Offmkts.com. Web, mobile, cloud, and AI-powered applications.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Set the theme before first paint so the page never flashes the wrong colors -->
+  <script>
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/><path d="m14.5 4-5 16"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01"/><path d="M6 17h.01"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+  </svg>
+
+  <!-- ================= Header ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Honda Takahiro — home">
+        <span class="brand-mark" aria-hidden="true">HT</span>
+        <span class="brand-name">Honda Takahiro</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">Contact</a>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= Home / About ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Full-stack developer <span aria-hidden="true">·</span> Founder of Offmkts.com</p>
+          <h1 class="hero-title" data-reveal>
+            <span class="hero-hello">I am</span>
+            <span class="hero-name">Honda</span>
+            <span class="hero-name">Takahiro<span class="hero-dot">.</span></span>
+          </h1>
+
+          <div class="about-card" data-reveal>
+            <h2 class="about-label">About</h2>
+            <p class="about-lead">I'm a full-stack developer and founder of Offmkts.com with 10+ years of experience delivering high-performance web and mobile solutions.</p>
+            <p>I have led monorepo transitions, optimized CI/CD pipelines, and deployed enterprise-scale Kubernetes systems, improving efficiency by up to 40%. Clients rely on my expertise in JavaScript, Node.js, React, and AWS to build scalable, user-centric products — whether launching an MVP or optimizing production apps.</p>
+            <p>I build AI-powered web applications and train custom models.</p>
+          </div>
+
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="#projects">View projects</a>
+          </div>
+        </div>
+
+        <div class="hero-photo" data-reveal>
+          <!-- Profile photo: assets/profile.jpg (square). If the file is missing, the monogram below is shown instead -->
+          <div class="photo-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Honda Takahiro" width="400" height="400"
+                 onerror="this.parentNode.classList.add('no-photo'); this.remove();">
+            <div class="photo-fallback" aria-hidden="true"><span>HT</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats" data-reveal>
+          <li><strong class="stat-num">10+</strong><span class="stat-label">years building web and mobile products</span></li>
+          <li><strong class="stat-num">13M+</strong><span class="stat-label">customers served by the Magicguide member portal</span></li>
+          <li><strong class="stat-num">50%</strong><span class="stat-label">fewer deployment failures after containerizing six Node apps</span></li>
+          <li><strong class="stat-num">40%</strong><span class="stat-label">peak efficiency gain from CI/CD and Kubernetes work</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= Skills ================= -->
+    <section id="skills" class="section skills theme-dark">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title">Skills</h2>
+        </header>
+
+        <div class="skills-grid" data-stagger>
+          <article class="skill-card" style="--hue:#6CB6FF">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-code"/></svg></span>
+              <h3>Frontend Development</h3>
+            </header>
+            <ul class="chips">
+              <li>React</li><li>Vue</li><li>Angular 4+</li><li>JavaScript</li><li>TypeScript</li><li>HTML</li><li>CSS</li><li>jQuery</li><li>Ajax</li><li>Bootstrap</li><li>Vuetify</li><li>Material Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" style="--hue:#5FD4A0">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-server"/></svg></span>
+              <h3>Backend Development</h3>
+            </header>
+            <ul class="chips">
+              <li>Node.js</li><li>Express</li><li>Python 2 &amp; 3</li><li>Django</li><li>Flask</li><li>Java 8</li><li>Spring Boot</li><li>JSP &amp; JSTL</li><li>JVM</li><li>Maven</li><li>C#</li><li>.NET</li><li>ASP.NET</li><li>REST APIs</li><li>RESTful Routing</li><li>SOAP</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" style="--hue:#F5B95C">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-cloud"/></svg></span>
+              <h3>Cloud &amp; DevOps</h3>
+            </header>
+            <ul class="chips">
+              <li>AWS</li><li>EC2</li><li>S3</li><li>AWS Diode</li><li>GovCloud</li><li>Google Cloud</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Jenkins</li><li>Nginx</li><li>Tomcat &amp; Apache</li><li>Linux</li><li>CentOS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" style="--hue:#B39DFF">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-database"/></svg></span>
+              <h3>Databases</h3>
+            </header>
+            <ul class="chips">
+              <li>MongoDB</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Firebase</li><li>NoSQL Database Design</li><li>ORM</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" style="--hue:#F58BB4">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-cpu"/></svg></span>
+              <h3>AI &amp; Machine Learning</h3>
+            </header>
+            <ul class="chips">
+              <li>Machine Learning</li><li>Artificial Intelligence</li><li>Natural Language Processing</li><li>Deep NLP</li><li>RNNs</li><li>TensorFlow</li><li>NumPy</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" style="--hue:#5FD3E6">
+            <header class="skill-head">
+              <span class="skill-icon"><svg class="icon"><use href="#i-wrench"/></svg></span>
+              <h3>Tools &amp; Practices</h3>
+            </header>
+            <ul class="chips">
+              <li>GitHub</li><li>GitLab</li><li>Bitbucket</li><li>Jira</li><li>Postman</li><li>Sentry</li><li>npm</li><li>pip</li><li>Virtual Environments</li><li>Agile Development</li><li>Scrum</li><li>OOP</li><li>MVC &amp; MTV Frameworks</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Experience ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title">Experiences</h2>
+          <p class="section-sub">Select a role to see what I delivered there.</p>
+        </header>
+
+        <div class="jobs" data-reveal>
+          <details class="job" open>
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Co-founder, CTO &amp; Senior Developer</h3>
+                <span class="job-company">Offmkts</span>
+              </span>
+              <span class="job-dates"><time datetime="2023-09">Sep 2023</time> – <time datetime="2026-10">Oct 2026</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Improved overall app stability, resulting in a more reliable and user-friendly experience.</li>
+              <li>Developed and structured features to meet client requirements, increasing user satisfaction and retention.</li>
+              <li>Reduced website loading time by 20% by applying best practices in code conventions and optimization techniques, resulting in decreased bounce rates and increased user engagement.</li>
+              <li>Adapted quickly to each client's specific needs, delivering projects that met and exceeded their expectations.</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Web &amp; Mobile Developer</h3>
+                <span class="job-company">Yelliapp</span>
+              </span>
+              <span class="job-dates"><time datetime="2022-04">Apr 2022</time> – <time datetime="2025-12">Dec 2025</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Implemented Sentry for error tracking, enabling real-time monitoring and faster issue resolution.</li>
+              <li>Resolved multiple critical bugs in the app, significantly improving user experience and stability.</li>
+              <li>Built an online editor for creating and editing documents inside the platform by forking an existing library, then analyzing and modifying it to customize its behavior.</li>
+              <li>Integrated Firebase services to enhance app functionality and enable robust data management.</li>
+              <li>Improved overall app stability, resulting in a more reliable and user-friendly experience.</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Software Developer</h3>
+                <span class="job-company">Lunarbyte</span>
+              </span>
+              <span class="job-dates"><time datetime="2023-08">Aug 2023</time> – <time datetime="2024-02">Feb 2024</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Achieved a faster and more efficient service by designing and implementing a microservices architecture that reduced the amount of data received and the request-response time.</li>
+              <li>Developed a conferencing system using BigBlueButton on the back end and server side, handling the conference feature the platform required and improving user engagement.</li>
+              <li>Created a tracking system that monitored working time and took regular screenshots, using efficient algorithms to ensure optimal system performance.</li>
+              <li>Implemented a comprehensive order tracking feature that lets users monitor their orders in real time, improving customer satisfaction and engagement.</li>
+              <li>Delivered a scalable architecture that supported future expansion and growth, allowing the platform to adapt to increasing user demands and new feature integrations.</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Web &amp; Mobile Developer</h3>
+                <span class="job-company">Versa Edge</span>
+              </span>
+              <span class="job-dates"><time datetime="2021-04">Apr 2021</time> – <time datetime="2023-06">Jun 2023</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Designed and implemented a robust user authentication system, ensuring secure access and protecting sensitive user information.</li>
+              <li>Developed core features for Magicguide's member-facing web portal using Angular and Node.js, serving 13M+ customers and travellers — improving posting rates by 18% through UX-driven frontend enhancements.</li>
+              <li>Containerized 6 Node applications using Docker and deployed them to an OpenShift (Kubernetes) cluster, reducing deployment failures by 50% and enabling consistent dev/staging/production environment parity.</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Full-stack Engineer</h3>
+                <span class="job-company"><span lang="ja">クラウドワークス</span> (CrowdWorks)</span>
+              </span>
+              <span class="job-dates"><time datetime="2018-03">Mar 2018</time> – <time datetime="2021-03">Mar 2021</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Created an Uber-like tuition platform from the ground up, using technologies such as JavaScript, MongoDB, and AngularJS.</li>
+              <li>Developed prototypes and MVCs for the company to spin off other services to be offered to tuition providers.</li>
+              <li>Collaborated with the CEO and CTO to address business and technical challenges, manage feasibility, and project timelines.</li>
+            </ul>
+          </details>
+
+          <details class="job">
+            <summary>
+              <span class="job-title">
+                <h3 class="job-role">Software Engineer</h3>
+                <span class="job-company" lang="ja">株式会社ウルトラ</span>
+              </span>
+              <span class="job-dates"><time datetime="2016-09">Sep 2016</time> – <time datetime="2019-02">Feb 2019</time></span>
+              <svg class="icon job-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <ul class="job-points">
+              <li>Created MVC projects to be presented to the board as prototypes.</li>
+              <li>Assisted in the creation of websites, converting PSD mockups into fully functioning sites.</li>
+              <li>Created a library that assists text editing on the web, similar to the Medium.com text editor.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Projects ================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title">Projects</h2>
+        </header>
+
+        <!-- Card screenshots live in assets/projects/. Replace a file there (keep its name) to change a thumbnail. -->
+        <div class="projects-grid" data-stagger>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">T</span>
+                <img src="assets/projects/tophap.jpg" alt="Screenshot of the tophap.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://tophap.com" target="_blank" rel="noopener">tophap.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Real estate analytics studio: home values, ownership history, comparable sales, and market trends in one place.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">B</span>
+                <img src="assets/projects/bordersavi.jpg" alt="Screenshot of the bordersavi.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://bordersavi.com" target="_blank" rel="noopener">bordersavi.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Vehicle import platform that tracks compliance, titling, photos, and invoices in one place.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">R</span>
+                <img src="assets/projects/risesms.jpg" alt="Screenshot of the risesms.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://risesms.com" target="_blank" rel="noopener">risesms.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Safety risk management platform for high-risk operations: hazard reports, incidents, audits, and inspections.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">Y</span>
+                <img src="assets/projects/yelliapp.jpg" alt="Screenshot of the yelliapp.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://yelliapp.com" target="_blank" rel="noopener">yelliapp.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Training and communication app for restaurant staff. I built its in-platform document editor and integrated Firebase services and Sentry error tracking.</p>
+            </div>
+          </article>
+
+          <article class="project project-featured">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">O</span>
+                <img src="assets/projects/offmkts.jpg" alt="Screenshot of the offmkts.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Co-founder &amp; CTO</p>
+              <h3 class="project-name"><a href="https://offmkts.com" target="_blank" rel="noopener">Offmkts</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">A private commercial real estate marketplace for off-market deals, developed from scratch along with the internal tools around it.</p>
+              <ul class="project-links">
+                <li><a href="https://offmkts.com" target="_blank" rel="noopener">offmkts.com</a></li>
+                <li><a href="https://admin.offmkts.com" target="_blank" rel="noopener">admin.offmkts.com</a></li>
+                <li><a href="https://crm.offmkts.com" target="_blank" rel="noopener">crm.offmkts.com</a></li>
+                <li><a href="https://crucible.offmkts.com" target="_blank" rel="noopener">crucible.offmkts.com</a></li>
+                <li><a href="https://doro.offmkts.com" target="_blank" rel="noopener">doro.offmkts.com</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">M</span>
+                <img src="assets/projects/magicguide.jpg" alt="Screenshot of the magicguide.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://magicguide.com" target="_blank" rel="noopener">magicguide.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Theme park companion with real-time wait times and maps. I built core features of its member-facing web portal with Angular and Node.js.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">A</span>
+                <img src="assets/projects/advanced-tuning.jpg" alt="Screenshot of the advanced-tuning.co.uk homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://advanced-tuning.co.uk" target="_blank" rel="noopener">advanced-tuning.co.uk</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">UK vehicle tuning company offering engine remapping for more power, torque, and fuel economy.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">R</span>
+                <img src="assets/projects/remapdash.jpg" alt="Screenshot of the remapdash.com homepage" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-name"><a href="https://remapdash.com" target="_blank" rel="noopener">remapdash.com</a><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></h3>
+              <p class="project-desc">Tuning file service portal software, built for vehicle tuners.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Education ================= -->
+    <section id="education" class="section section-tight">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title">Education</h2>
+        </header>
+
+        <div class="edu-card" data-reveal>
+          <span class="edu-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+          <div class="edu-main">
+            <h3>Yokohama National University</h3>
+            <p>Bachelor's Degree, Computer Science</p>
+          </div>
+          <p class="edu-dates"><time datetime="2010">2010</time> – <time datetime="2015">2015</time></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <header class="section-head section-head-left" data-reveal>
+          <h2 class="section-title">Contact me</h2>
+          <p class="section-sub">Launching an MVP or optimizing a production app? Tell me about it.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form" data-reveal>
+            <div class="field-row">
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="6" required></textarea>
+            </div>
+            <div class="form-foot">
+              <button class="btn btn-primary" type="submit">Send message <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+              <p class="form-note" role="status" aria-live="polite">Opens your email app with the message filled in.</p>
+            </div>
+          </form>
+
+          <!-- EDIT ME: replace the placeholder email, phone number, address, and LinkedIn URL below.
+               The form above sends to whatever address is in the #contact-email link. -->
+          <aside class="contact-info" data-reveal aria-label="Contact details">
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <a id="contact-email" class="contact-value" href="mailto:tenx.fullstack@gmail.com">tenx.fullstack@gmail.com</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+                <span>
+                  <span class="contact-label">Phone number</span>
+                  <a class="contact-value" href="tel:+15163411791">+1 516 341 1791</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <span>
+                  <span class="contact-label">Address</span>
+                  <span class="contact-value">Tokyo, Japan</span>
+                </span>
+              </li>
+            </ul>
+
+            <div class="socials">
+              <a class="social" href="https://github.com/tenx-developer" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+              <a class="social" href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Honda Takahiro</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

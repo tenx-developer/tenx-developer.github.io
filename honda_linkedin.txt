@@ -1,0 +1,65 @@
+
+About
+I am a full stack developer and founder of Offmkts.com with 15+ years of experience delivering high-performance web and mobile solutions.
+I have led monorepo transitions, optimized CI/CD pipelines, and deployed enterprise-scale Kubernetes systems, improving efficiency by up to 40%. 
+Clients rely on my expertise in JavaScript, Node.js, React, and AWS to build scalable, user-centric products—whether launching an MVP or optimizing production apps.
+I build AI-powered web applications and train custom models.
+
+SKILLS
+• Vue, Angular 4+, React, JavaScript, Node.js, Express, TypeScript, C#, .NET, ASP.NET
+• HTML, CSS, Ajax, jQuery, Bootstrap, Vuetify, Material Design
+• Python 2 & 3, Flask, Django, Jupyter Notebooks
+• Java 8, JSTL, JSPs, JVM, Tomcat & Apache, Maven, Spring Boot
+• MongoDB, PostGreSQL, MySQL, SQLite
+• APIs, SOAPs, AWS, EC2, S3, AWS Diode, GovCloud, Pivotal, GitHub, GitLab, BitBucket, Jira, Jenkins, Docker, Deployment, Postman, RESTful Routing, Modularization, NoSQL Database Design, Nginx, Green Unicorn, Pip, NPM, MobaXterm, SQL Alchemy, Virtual Environments, Linux, CentOS, Agile Development, Scrum project management, OOP, ORM, ERD Diagrams, MTV and MVC Frameworks
+• Machine Learning, Artificial Intelligence, Natural Language Processing, Deep NLP, RNNs, Word2Vec – AWS ML tools, GoogleCloud, TensorFlow, Pandas, Numpy, Scikit-Learn, Keras, TensorForce
+
+experience
+- Co-founder and CTO & Senior Developer | Offmkts | Sep 2023 - Oct 2026
+* Improved overall app stability, resulting in a more reliable and user-friendly experience.
+* Developed and structured features to meet client requirements, increasing user satisfaction and retention.
+* Reduced website loading time by 20% by applying best practices in code conventions and optimization techniques, resulting in decreased bounce rates and increased user engagement.
+* Adapted quickly to each client's specific needs, delivering projects that met and exceeded their expectations.
+
+- Web & Mobile developer | Yelliapp | Apr 2022 - Dec 2025
+* Implemented Sentry for error tracking, enabling real-time monitoring and faster issue resolution.
+* Resolved multiple critical bugs in the app, significantly improving user experience and stability.
+* Enhanced the functionality and user experience by implementing an online editor to create and edit documents in the platform by forking directly into a library and analyzing and modifying it to customize the behavior.
+* Integrated Firebase services enhance app functionality and enable robust data management.
+* Improved overall app stability, resulting in a more reliable and user-friendly experience.
+
+- Software developer | Lunarbyte | Aug 2023 - Feb 2024
+* Achieved a faster and more efficient service by designing and implementing a microservices architecture to reduce the amount of data received and request-response time.
+* Developed a conferencing system using BigBlueButton on the back-end and server side, effectively handling the conference feature required by the platform and improving user engagement.
+* Created a tracking system that monitored working time and took screenshots regularly, using efficient algorithms to ensure optimal system performance.
+* Implemented a comprehensive order tracking feature, enabling users to monitor their orders in real-time, improving customer satisfaction and engagement.
+* Delivered a scalable architecture that supported future expansion and growth, allowing the platform to adapt to increasing user demands and new feature integrations.
+
+- Web & Mobile developer | Versa Edge | Apr 2021 - Jun 2023
+* Designed and implemented a robust user authentication system, ensuring secure access and protecting sensitive user information.
+* Developed core features for Magicguide's member-facing web portal using Angular and Node.js, serving 13M+ customers and trevellers — improving posting rates by 18% through UX-driven frontend enhancements.
+* Containerized 6 Node applications using Docker and deployed them to an OpenShift (Kubernetes) cluster, reducing deployment failures by 50% and enabling consistent dev/staging/production environment parity.
+
+- Full-stack Engineer | クラウドワークス(crowdworks) | Mar 2018 - Mar 2021
+* Created an Uber-like tuition platform from the ground up, implementing technologies such as JavaScript, MongoDB, and AngularJS.
+* Developed prototypes and MVCs for the company to spin off other services to be offered to tuition providers.
+* Collaborated with the CEO and CTO to address business and technical challenges, manage the feasibility, and project a timeline.
+
+- Software Engineer | 株式会社ウルトラ | Sep 2016 - Feb 2019
+* Created MVC projects to be presented to the board as prototypes.
+* Assisted in the creation of websites. Converted PSD mockups into a fully functioning website.
+* Created a library that assists text editing on the web for medium.com, similar to the text editor.
+
+projects:
+- tophap.com
+- bordersavi.com
+- risesms.com
+- yelliapp.com
+- offmkts (offmkts.com, admin.offmkts.com, crm.offmkts.com, crucible.offmkts.com, doro.offmkts.com)
+- magicguide.com
+- advanced-tuning.co.uk
+- remapdash.com
+
+Education: 
+Yokohama National University
+Bachelor's Degree, Computer Science (2010 - 2015)
