@@ -748,6 +748,92 @@ a { color: inherit; }
 .project-featured .project-body { flex: 1; min-width: 0; justify-content: center; padding: 1.5rem 1.6rem; }
 .project-featured .project-name { justify-content: flex-start; font-size: 1.6rem; letter-spacing: -.025em; }
 
+/* ---------- Certificates ----------
+   Cards reuse the .project component; only the differences live here. */
+
+.certs { border-bottom: 0; } /* the Skills band right below draws the dividing line */
+
+.cert .window-view { background: #FFFFFF; } /* the screenshots are light pages in both themes */
+.cert .window-view img.shot-bottom { object-position: center bottom; }
+.cert:hover .project-name .icon { transform: scale(1.15); }
+
+/* ---------- Lightbox (full-size certificate screenshot) ---------- */
+
+html:has(.lightbox[open]) { overflow: hidden; }
+
+.lightbox {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 4.25rem 1.25rem 1.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.lightbox[open] {
+  display: grid;
+  place-items: center;
+  animation: lightbox-in .25s var(--ease);
+}
+.lightbox::backdrop {
+  background: rgba(5, 7, 16, .88);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+@keyframes lightbox-in {
+  from { opacity: 0; transform: scale(.98); }
+}
+
+.lightbox-figure {
+  display: grid;
+  justify-items: center;
+  gap: .9rem;
+  max-width: 100%;
+  margin: 0;
+}
+.lightbox-img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 10rem);
+  max-height: calc(100dvh - 10rem);
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .8);
+}
+.lightbox figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem 1.25rem;
+  color: var(--text-muted);
+  font-size: .9rem;
+  text-align: center;
+}
+.lightbox-open {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  color: var(--text);
+  font-weight: 500;
+  text-underline-offset: 3px;
+}
+.lightbox-open:hover { color: var(--accent); }
+.lightbox-open .icon { width: 15px; height: 15px; }
+.lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  border-color: var(--line-strong);
+  background: var(--bg-raised);
+  color: var(--text);
+}
+.lightbox-close:hover { border-color: var(--text); }
+
 /* ---------- Education ---------- */
 
 .edu-card {
@@ -919,6 +1005,12 @@ a.contact-value:hover { color: var(--accent); }
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1020px) {
+  /* Six nav links: tighten them so the header still fits above the mobile-menu breakpoint */
+  .header-inner { gap: .5rem; }
+  .brand-name { white-space: nowrap; }
+  .site-nav { gap: 0; }
+  .site-nav a { padding-inline: .55rem; font-size: .9rem; }
+
   .skills-grid,
   .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 

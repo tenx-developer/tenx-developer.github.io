@@ -41,6 +41,7 @@
     <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></symbol>
     <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
     <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
@@ -65,6 +66,7 @@
 
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <a href="#home">Home</a>
+        <a href="#certificates">Certificates</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
@@ -129,6 +131,76 @@
           <li><strong class="stat-num">50%</strong><span class="stat-label">fewer deployment failures after containerizing six Node apps</span></li>
           <li><strong class="stat-num">40%</strong><span class="stat-label">peak efficiency gain from CI/CD and Kubernetes work</span></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ================= Certificates ================= -->
+    <section id="certificates" class="section section-alt certs">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title">Certificates</h2>
+          <p class="section-sub">Public pages that back up my role and track record. Select a card to see the full screenshot.</p>
+        </header>
+
+        <!-- Certificate screenshots live in screen/. A card opens its screenshot in the viewer (#lightbox) at the end of this file. -->
+        <div class="projects-grid" data-stagger>
+
+          <article class="project cert">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">W</span>
+                <img class="shot-bottom" src="screen/offmkts.png" alt="Offmkts page on Wefunder with Honda Takahiro listed on the team as CTO and Co-Founder" width="817" height="887" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Wefunder</p>
+              <h3 class="project-name"><a href="screen/offmkts.png" data-lightbox data-caption="Wefunder — Offmkts team listing">CTO &amp; Co-Founder at Offmkts</a><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></h3>
+              <p class="project-desc">The Offmkts fundraising page on Wefunder lists me on the team as CTO &amp; Co-Founder, citing 10 years of experience across React, React Native, and back-end development and leading teams of 2–10 developers.</p>
+              <ul class="project-links">
+                <li><a href="https://wefunder.com/offmkts" target="_blank" rel="noopener">wefunder.com/offmkts</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project cert">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">G</span>
+                <img src="screen/github_profile.png" alt="GitHub profile of tenx-developer showing 55 repositories and the 2023 contribution graph" width="1536" height="877" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">GitHub</p>
+              <h3 class="project-name"><a href="screen/github_profile.png" data-lightbox data-caption="GitHub — tenx-developer profile">GitHub profile</a><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></h3>
+              <p class="project-desc">My tenx-developer account: 55 repositories and 412 contributions in 2023, with a history that goes back more than a decade.</p>
+              <ul class="project-links">
+                <li><a href="https://github.com/tenx-developer" target="_blank" rel="noopener">github.com/tenx-developer</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project cert">
+            <div class="window">
+              <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-view">
+                <span class="window-mark" aria-hidden="true">C</span>
+                <img src="screen/crowdwork_en.png" alt="CrowdWorks ranking page showing 1st place in the overall and engineer contract rankings for February 2021" width="1038" height="842" loading="lazy" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">CrowdWorks</p>
+              <h3 class="project-name"><a href="screen/crowdwork_en.png" data-lightbox data-caption="CrowdWorks — ranking achievements (translated)">No. 1 in contract rankings</a><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></h3>
+              <p class="project-desc">Ranked 1st in both the overall and the engineer contract rankings for February 2021 on CrowdWorks, one of Japan's largest freelance platforms, with more weekly top-10 placements through 2023.</p>
+              <ul class="project-links">
+                <li><a href="screen/crowdwork.png" data-lightbox data-caption="CrowdWorks — ranking achievements (Japanese original)" data-alt="Original Japanese CrowdWorks ranking page showing 1st place in the overall and engineer contract rankings for February 2021">Japanese original</a></li>
+                <li><a href="https://crowdworks.jp/public/employees/3303942" target="_blank" rel="noopener">CrowdWorks profile</a></li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
 
@@ -541,6 +613,20 @@
       <a href="#home">Back to top</a>
     </div>
   </footer>
+
+  <!-- Full-size viewer for the certificate screenshots. Without JS the cards simply link to the image. -->
+  <dialog id="lightbox" class="lightbox theme-dark" aria-label="Certificate screenshot">
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" alt="">
+      <figcaption>
+        <span class="lightbox-caption"></span>
+        <a class="lightbox-open" href="#" target="_blank" rel="noopener">Open in new tab<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </figcaption>
+    </figure>
+    <button class="icon-btn lightbox-close" type="button" data-lightbox-close aria-label="Close" autofocus>
+      <svg class="icon"><use href="#i-close"/></svg>
+    </button>
+  </dialog>
 
   <script src="script.js"></script>
 </body>

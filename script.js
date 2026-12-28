@@ -95,6 +95,38 @@
     revealables.forEach((el) => el.classList.add('is-visible'));
   }
 
+  /* ---------- Certificate screenshot viewer ----------
+     Any link with data-lightbox opens its image in the #lightbox dialog.
+     Where <dialog> isn't supported the link just opens the image itself. */
+  const lightbox = document.getElementById('lightbox');
+
+  if (lightbox && typeof lightbox.showModal === 'function') {
+    const lightboxImg = lightbox.querySelector('.lightbox-img');
+    const lightboxCaption = lightbox.querySelector('.lightbox-caption');
+    const lightboxOpen = lightbox.querySelector('.lightbox-open');
+
+    document.addEventListener('click', (event) => {
+      const trigger = event.target.closest('a[data-lightbox]');
+      if (!trigger) return;
+      // Leave ctrl/cmd/shift/middle clicks alone so "open in new tab" still works
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      event.preventDefault();
+      const cardImage = trigger.closest('.cert')?.querySelector('.window-view img');
+      lightboxImg.src = trigger.href;
+      lightboxImg.alt = trigger.dataset.alt || cardImage?.alt || '';
+      lightboxCaption.textContent = trigger.dataset.caption || '';
+      lightboxOpen.href = trigger.href;
+      lightbox.showModal();
+    });
+
+    // A click on the dialog itself is a click on the dimmed area around the image
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox || event.target.closest('[data-lightbox-close]')) lightbox.close();
+    });
+    lightbox.addEventListener('close', () => lightboxImg.removeAttribute('src'));
+  }
+
   /* ---------- Contact form ----------
      GitHub Pages is static, so there is no server to post to. The form
      hands the message to the visitor's email app, addressed to whatever
